@@ -100,9 +100,3 @@ React 기반의 UI 구현 경험을 바탕으로 풀스택 개발자로 성장 �
 - **GitHub, Notion, Figma를 활용한 협업 및 문서화 경험**이 있습니다.
 
 ---
-
-## 📫 Contact
-
-- GitHub: [hansol04](https://github.com/hansol04)  
-- Email: gksthf0428@naver.com
-- 01099753645
